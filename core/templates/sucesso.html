@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>Dados Cadastrados</title></head>
+<body>
+    <h1>Cadastro Realizado!</h1>
+    <p>Nome: {{ dados.nome }}</p>
+    <p>CPF: {{ dados.cpf }}</p>
+    <p>Nascimento: {{ dados.nascimento }}</p>
+    <p>Ocupação: {{ dados.ocupacao|join:", " }}</p>
+    <br><a href="/">Voltar para Início</a>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head><title>Autenticação</title></head>
+<body>
+    <h1>Login</h1>
+    <form method="POST">
+        {% csrf_token %}
+        <p>E-mail: <input type="email" name="email" required></p>
+        <p>Senha: <input type="password" name="senha" required></p>
+        <p><input type="submit" value="Autenticar"></p>
+    </form>
+    <a href="/">Voltar para Início</a>
+</body>
+</html>

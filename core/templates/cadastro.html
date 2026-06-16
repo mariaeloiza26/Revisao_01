@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head><title>Cadastro de Usuário</title></head>
+<body>
+    <h1>Cadastro de Usuário</h1>
+    <form method="POST">
+        {% csrf_token %}
+        <p>Nome: <input type="text" name="nome" required></p>
+        <p>CPF: <input type="text" name="cpf" required></p>
+        <p>Data de Nascimento: <input type="date" name="nascimento" required></p>
+        <p>Ocupação:<br>
+        <input type="checkbox" name="ocupacao" value="Discente"> Discente<br>
+        <input type="checkbox" name="ocupacao" value="Docente"> Docente<br>
+        <input type="checkbox" name="ocupacao" value="Técnico"> Técnico</p>
+        <p><input type="submit" value="Cadastrar"></p>
+    </form>
+</body>
+</html>
